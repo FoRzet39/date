@@ -1,0 +1,111 @@
+.date-container {
+  background: white;
+  border-radius: 30px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.date-title {
+  text-align: center;
+  color: #764ba2;
+  margin-bottom: 10px;
+}
+
+.date-subtitle {
+  text-align: center;
+  color: #ff6b6b;
+  margin-bottom: 30px;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.day-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.day-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.day-card.selected {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+  color: white;
+}
+
+.day-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.day-date {
+  font-size: 14px;
+}
+
+.time-section {
+  margin: 30px 0;
+  animation: fadeIn 0.5s;
+}
+
+.time-section h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 15px;
+}
+
+.time-btn {
+  padding: 12px;
+  background: #f0f0f0;
+  border: 2px solid transparent;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.time-btn:hover {
+  background: #e0e0e0;
+}
+
+.time-btn.selected {
+  background: #4caf50;
+  color: white;
+  border-color: #45a049;
+}
+
+.selected-info {
+  text-align: center;
+  padding: 15px;
+  background: #e8f5e9;
+  border-radius: 10px;
+  margin: 20px 0;
+  color: #2e7d32;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

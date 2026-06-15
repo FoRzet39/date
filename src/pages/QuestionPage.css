@@ -1,0 +1,96 @@
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.question-card {
+  background: white;
+  border-radius: 30px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  width: 100%;
+}
+
+.title {
+  color: #764ba2;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.question-text {
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.buttons-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.choice-btn {
+  padding: 15px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.yes-btn {
+  background: #ff6b6b;
+  color: white;
+}
+
+.yes-btn:hover {
+  background: #ff5252;
+  transform: scale(1.05);
+}
+
+.no-btn {
+  background: #ddd;
+  color: #666;
+}
+
+.no-btn:hover {
+  background: #ccc;
+}
+
+.choice-btn.selected {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.happy-message {
+  color: #4caf50;
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.sad-message {
+  color: #ff9800;
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.next-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  margin-top: 20px;
+}
+
+.next-btn:hover {
+  transform: translateY(-2px);
+}
